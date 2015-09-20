@@ -11,3 +11,8 @@
 
 * {% now 'Y' %}
  * 현재 시간 (연도) 표기
+
+### Chapter 4
+
+* Mac에서 postgresql 서버 시작 명령어
+** pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
