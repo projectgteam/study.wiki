@@ -8,3 +8,6 @@
  * url(r'^(?P<slug>[\w./-]+)/$', page, name='page')
   * [공식 문서 링크](https://docs.python.org/2/library/re.html)
   * 매칭된 string을 slug 변수로 reference 가능
+
+* {% now 'Y' %}
+ * 현재 시간 (연도) 표기
