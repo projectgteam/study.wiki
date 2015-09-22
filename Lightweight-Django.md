@@ -16,3 +16,14 @@
 
 * Mac에서 postgresql 서버 시작 명령어
  * pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
+* python3 validator style
+
+```python    
+def validate_end(self, value):
+        end_date = value
+        new = not self.instance
+        changed = self.instance and self.instance.end != end_date
+        if (new or changed) and (end_date < date.today()):
+            msg = _('End date cannot be in the past.')
+            raise serializers.ValidationError(msg)
+        return value```
